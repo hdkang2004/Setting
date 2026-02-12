@@ -1,2 +1,3 @@
-# first_myproject
-welcome to my world
+# Setting
+vi ~/.bashrc
+source ~/alias_settings_jazzy.sh
